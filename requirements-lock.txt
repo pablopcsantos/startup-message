@@ -22,4 +22,4 @@ winrt-Windows.Foundation==4!10.0.28000.2957
 winrt-Windows.Foundation.Collections==4!10.0.28000.2957
 winrt-Windows.Storage==4!10.0.28000.2957
 winrt-runtime==4.1.0
-winrt-windows-storage-streams==4!10.0.28000.2957
+winrt-windows-storage-streams==4!10.0.28000.3231
